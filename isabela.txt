@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bela 3 Anos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:linear-gradient(#8ed8ff,#fff7c2);min-height:100vh;display:flex;justify-content:center;padding:20px}
+.card{background:#fffdf0;max-width:430px;width:100%;border-radius:30px;padding:30px 22px;text-align:center;box-shadow:0 10px 30px #0003;border:6px solid #ffcf3f}
+h1{font-size:64px;color:#e63946;line-height:1;text-shadow:3px 3px #ffcf3f}
+h2{color:#1d7a2f;font-size:32px;margin:8px 0 18px}
+p{font-size:19px;color:#444;margin:10px 0;line-height:1.4}
+.info{background:#eaf7e6;border-radius:18px;padding:16px;margin:20px 0}
+input{width:100%;padding:15px;margin:8px 0;border:2px solid #ffcf3f;border-radius:14px;font-size:17px}
+button,a.btn{display:block;width:100%;padding:16px;margin-top:12px;border:0;border-radius:16px;background:#25d366;color:white;font-size:19px;font-weight:bold;text-decoration:none;cursor:pointer}
+a.mapa{background:#e63946}
+#contagem{font-weight:bold;color:#e63946;font-size:20px}
+</style>
+</head>
+<body>
+<div class="card">
+  <p>🌻 Você foi convidado para o 🌻</p>
+  <h1>BELA</h1>
+  <h2>3 ANOS</h2>
+  <p>Venha comemorar com a gente no Sítio da Bela!</p>
+
+  <div class="info">
+    <p>📅 <b>09 de janeiro</b></p>
+    <p>🕡 <b>Às 18h30</b></p>
+    <p>📍 <b>Espaço Elza Marques Recepções</b></p>
+    <p id="contagem"></p>
+  </div>
+
+  <input id="nome" placeholder="Digite seu nome">
+  <input id="qtd" type="number" min="1" placeholder="Quantas pessoas vão? Ex: 3">
+
+  <button onclick="confirmar()">✅ Confirmar presença</button>
+  <a class="btn mapa" target="_blank" href="https://www.google.com/maps/search/Espa%C3%A7o+Elza+Marques+Recep%C3%A7%C3%B5es">📍 Ver localização</a>
+</div>
+
+<script>
+function confirmar(){
+  const nome=document.getElementById('nome').value.trim();
+  const qtd=document.getElementById('qtd').value.trim();
+  if(!nome||!qtd){alert('Digite seu nome e a quantidade de pessoas');return;}
+  const msg=`Olá! Eu sou ${nome} e confirmo presença no aniversário da Bela de 3 anos. Vão ${qtd} pessoa(s).`;
+  window.open('https://wa.me/5588988495990?text='+encodeURIComponent(msg),'_blank');
+}
+const festa=new Date('2027-01-09T18:30:00');
+setInterval(()=>{
+  const falta=festa-new Date();
+  if(falta<0){document.getElementById('contagem').innerText='É hoje! 🎉';return;}
+  const d=Math.floor(falta/86400000);
+  const h=Math.floor(falta/3600000)%24;
+  const m=Math.floor(falta/60000)%60;
+  document.getElementById('contagem').innerText=`Faltam ${d} dias, ${h}h e ${m}min 🎉`;
+},1000);
+</script>
+</body>
+</html>
