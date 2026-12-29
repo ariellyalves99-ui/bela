@@ -4,81 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Convite da Bela, 3 aninhos</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Playfair Display',serif;background:#fff8dc;background-image:radial-gradient(#ffe9a8 1.5px,transparent 1.6px);background-size:26px 26px;min-height:100vh;color:#b8860b;overflow-x:hidden;text-align:center}
-.canto{position:fixed;font-size:44px;opacity:.75;z-index:1}
-.petala{position:fixed;top:-20px;color:#f4b942;opacity:.55;animation:cair linear infinite;z-index:1}
-@keyframes cair{to{transform:translateY(110vh) rotate(320deg)}}
-main,section{position:relative;z-index:2;max-width:520px;margin:auto;padding:34px 20px 10px}
-.placa{display:inline-block;background:linear-gradient(#ffe45e,#ffb703);border:4px solid #fff;outline:2px solid #e0a800;border-radius:18px 42px 18px 42px;padding:8px 52px 12px;box-shadow:0 8px 20px #d9a40055}
-.placa h1{font-family:'Great Vibes',cursive;font-size:64px;line-height:.9;color:#d90429}
-.placa p{font-family:'Great Vibes',cursive;font-size:30px;color:#2f9e44;line-height:1}
-.convite{margin-top:34px;font-size:19px;font-weight:700;line-height:1.55;letter-spacing:.5px;color:#c21807}
-.data{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:24px;color:#d90429}
-.data b{font-size:46px;font-weight:500;line-height:1}
-.data span{display:block;font-size:19px;letter-spacing:2px}
-.meio{font-size:52px}
-.local{font-size:27px;margin-top:14px;color:#2f9e44;font-weight:700}
-.contagem{display:flex;justify-content:center;gap:9px;margin-top:20px;font-family:Nunito}
-.contagem div{background:#ffffffcc;border-radius:13px;width:64px;padding:9px 0;box-shadow:0 4px 12px #d9a40033}
-.contagem b{display:block;font-size:27px;color:#d90429;line-height:1}
-.contagem span{font-size:13px;color:#b8860b}
-.botoes{display:flex;justify-content:center;gap:30px;margin-top:28px;font-family:Nunito}
-.botoes button,.botoes a{border:0;background:none;cursor:pointer;text-decoration:none;color:#c21807;font-family:Nunito;font-weight:800;font-size:13px;line-height:1.25;width:96px}
-.circulo{width:74px;height:74px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(#ffb703,#fb8500);color:#fff;font-size:36px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px #fb850066}
-.turma{width:min(88vw,390px);display:block;margin:26px auto 0}
-#abertura{position:fixed;inset:0;z-index:20;background:#fff8dc;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;cursor:pointer}
-#abertura .frase{font-family:'Great Vibes',cursive;font-size:42px;color:#c21807;margin:34px 0 8px;line-height:1.15}
-.envelope{font-size:150px;line-height:1;filter:drop-shadow(0 14px 14px #d9a40055);animation:pulsa 1.2s ease-in-out infinite alternate}
-@keyframes pulsa{to{transform:scale(1.05) rotate(-2deg)}}
-.clique{font-family:Nunito;font-weight:800;color:#b8860b;margin-top:14px}
-#confirmar,#presentes{display:none;font-family:Nunito;text-align:left}
-#confirmar .placa,#presentes .placa{display:block;width:max-content;margin:auto;text-align:center}
-#confirmar h2,#presentes h2{font-family:'Great Vibes',cursive;font-size:48px;color:#d90429;text-align:center;margin:36px 0 22px;font-weight:400}
-#confirmar label{color:#c21807;font-weight:800;font-size:15px}
-#nome{width:100%;padding:15px 20px;margin:7px 0 18px;border:2px solid #e0a800;border-radius:999px;font-size:16px;font-family:Nunito;background:#fff;outline:none}
-.escolha{display:flex;gap:10px;margin-bottom:22px}
-.escolha button{flex:1;padding:14px;border-radius:999px;border:2px solid #d90429;background:#fff;color:#d90429;font-family:Nunito;font-weight:800;font-size:16px;cursor:pointer}
-.escolha button.ativo{background:#d90429;color:#fff}
-.qtd{display:flex;align-items:center;gap:18px;color:#c21807;font-weight:800}
-.qtd p{flex:1;line-height:1.25}
-.qtd button{width:46px;height:46px;border:0;border-radius:50%;background:#d90429;color:#fff;font-size:26px;cursor:pointer}
-.qtd b{font-size:24px;color:#c21807;min-width:24px;text-align:center}
-.acoes{display:flex;gap:12px;margin-top:34px}
-.acoes button{padding:15px 26px;border-radius:999px;font-family:Nunito;font-weight:800;font-size:16px;cursor:pointer}
-.voltar{background:#fff;border:2px solid #e0a800;color:#b8860b}
-.enviar{flex:1;background:#2f9e44;border:0;color:#fff;box-shadow:0 8px 18px #2f9e4455}
-.intro{text-align:center;color:#8a6d1f;font-size:17px;line-height:1.45;margin-bottom:20px}
-.presente{display:flex;align-items:center;gap:18px;background:#ffffffb8;border-radius:22px;padding:16px 20px;margin:13px 0;box-shadow:0 5px 16px #d9a40022}
-.presente .icone{width:64px;height:64px;flex:none;border-radius:50%;background:linear-gradient(#ffe45e,#ffb703);display:flex;align-items:center;justify-content:center;font-size:34px}
-.presente b{display:block;color:#c21807;font-size:21px}
-.presente span{color:#8a6d1f;font-size:16px}
-#presentes .voltar{display:block;margin:26px auto 0}
+body{font-family:'Cormorant Garamond',serif;background:#fdfaf0;color:#7a5c1e;min-height:100vh;overflow-x:hidden;text-align:center}
+body:before{content:"";position:fixed;inset:14px;border:1px solid #d8b45a88;outline:1px solid #d8b45a44;outline-offset:5px;pointer-events:none;z-index:5}
+.flor{position:fixed;width:150px;opacity:.5;z-index:0;pointer-events:none}
+.petala{position:fixed;top:-16px;width:9px;height:13px;background:#e9c46a;border-radius:80% 0 80% 0;opacity:.45;animation:cair linear infinite;z-index:1}
+@keyframes cair{to{transform:translateY(110vh) rotate(300deg)}}
+main,section{position:relative;z-index:2;max-width:540px;margin:auto;padding:52px 28px 24px}
+.nome{font-family:'Great Vibes',cursive;font-size:92px;line-height:.95;color:#b23a2e;font-weight:400}
+.anos{display:flex;align-items:center;justify-content:center;gap:14px;font-family:Jost;letter-spacing:5px;font-size:15px;text-transform:uppercase;color:#5f7d4f}
+.anos:before,.anos:after{content:"";width:52px;height:1px;background:#c9a227}
+.convite{margin-top:38px;font-size:24px;font-weight:600;line-height:1.5;letter-spacing:1.5px;text-transform:uppercase;color:#8a6d1f}
+.data{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:30px;color:#b23a2e}
+.data b{font-size:52px;font-weight:500;line-height:1}
+.data span{display:block;font-family:Jost;font-size:13px;letter-spacing:4px;text-transform:uppercase;margin-top:5px;color:#7a5c1e}
+.divisor{width:1px;height:62px;background:#d8b45a}
+.local{font-size:30px;font-style:italic;margin-top:24px;color:#5f7d4f}
+.contagem{display:flex;justify-content:center;gap:10px;margin-top:26px;font-family:Jost}
+.contagem div{border:1px solid #e3cf96;background:#ffffff90;border-radius:4px;width:66px;padding:10px 0}
+.contagem b{display:block;font-family:'Cormorant Garamond';font-size:32px;color:#b23a2e;line-height:1}
+.contagem span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a07d2c}
+.botoes{display:flex;justify-content:center;gap:26px;margin-top:36px;font-family:Jost}
+.botoes button,.botoes a{border:0;background:none;cursor:pointer;text-decoration:none;color:#8a6d1f;font-family:Jost;font-weight:500;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;line-height:1.5;width:104px}
+.circulo{width:76px;height:76px;margin:0 auto 10px;border-radius:50%;border:1px solid #c9a227;background:#fffdf4;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px #c9a22722;transition:.25s}
+.botoes button:hover .circulo,.botoes a:hover .circulo{background:#f7ead0;transform:translateY(-3px)}
+.circulo svg{width:32px;height:32px;stroke:#b23a2e;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.turma{width:min(86vw,380px);display:block;margin:34px auto 0}
+#abertura{position:fixed;inset:0;z-index:20;background:#fdfaf0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;cursor:pointer}
+#abertura .frase{font-size:34px;font-style:italic;color:#8a6d1f;margin:30px 0 6px;line-height:1.3}
+.envelope{width:210px;filter:drop-shadow(0 16px 18px #c9a22733);animation:pulsa 1.4s ease-in-out infinite alternate}
+@keyframes pulsa{to{transform:scale(1.04)}}
+.clique{font-family:Jost;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#a07d2c;margin-top:20px}
+#confirmar,#presentes{display:none;font-family:Jost;text-align:left}
+#confirmar .topo,#presentes .topo{text-align:center}
+#confirmar h2,#presentes h2{font-family:'Great Vibes',cursive;font-size:54px;color:#b23a2e;text-align:center;margin:34px 0 24px;font-weight:400}
+#confirmar label{color:#8a6d1f;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+#nome{width:100%;padding:15px 20px;margin:8px 0 20px;border:1px solid #d8b45a;border-radius:999px;font-size:16px;font-family:Jost;background:#fff;outline:none}
+.escolha{display:flex;gap:10px;margin-bottom:24px}
+.escolha button{flex:1;padding:14px;border-radius:999px;border:1px solid #b23a2e;background:#fff;color:#b23a2e;font-family:Jost;font-size:15px;cursor:pointer}
+.escolha button.ativo{background:#b23a2e;color:#fff}
+.qtd{display:flex;align-items:center;gap:18px;color:#8a6d1f}
+.qtd p{flex:1;line-height:1.4;font-size:15px}
+.qtd button{width:44px;height:44px;border:1px solid #b23a2e;border-radius:50%;background:#fff;color:#b23a2e;font-size:24px;cursor:pointer}
+.qtd b{font-size:22px;color:#b23a2e;min-width:24px;text-align:center}
+.acoes{display:flex;gap:12px;margin-top:36px}
+.acoes button{padding:15px 26px;border-radius:999px;font-family:Jost;font-size:15px;cursor:pointer}
+.voltar{background:#fff;border:1px solid #d8b45a;color:#a07d2c}
+.enviar{flex:1;background:#5f7d4f;border:0;color:#fff}
+.intro{text-align:center;font-family:'Cormorant Garamond';font-size:21px;font-style:italic;color:#8a6d1f;line-height:1.45;margin-bottom:22px}
+.presente{display:flex;align-items:center;gap:18px;background:#ffffffa8;border:1px solid #eee0b8;border-radius:6px;padding:16px 20px;margin:12px 0}
+.presente .icone{width:62px;height:62px;flex:none;border-radius:50%;border:1px solid #c9a227;background:#fffdf4;display:flex;align-items:center;justify-content:center}
+.presente svg{width:29px;height:29px;stroke:#b23a2e;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.presente b{display:block;font-family:'Cormorant Garamond';color:#b23a2e;font-size:25px}
+.presente span{color:#8a6d1f;font-size:15px}
+#presentes .voltar{display:block;margin:28px auto 0}
 </style>
 </head>
 <body>
-<div class="canto" style="top:6px;left:8px">🌿🌻</div>
-<div class="canto" style="top:6px;right:8px">🌻🌿</div>
-<div class="canto" style="bottom:6px;left:8px">🌿🌼</div>
-<div class="canto" style="bottom:6px;right:8px">🌼🌿</div>
+
+<svg class="flor" style="top:-18px;left:-18px" viewBox="0 0 100 100"><g fill="none" stroke="#c9a227" stroke-width="1.4"><circle cx="34" cy="34" r="10" fill="#f2d492"/><path d="M34 8v14M34 46v14M8 34h14M46 34h14M16 16l10 10M42 42l10 10M52 16L42 26M26 42L16 52"/><path d="M52 62q22-4 30-24M62 72q20 2 32-12" stroke="#7d9b6a"/></g></svg>
+<svg class="flor" style="top:-18px;right:-18px;transform:scaleX(-1)" viewBox="0 0 100 100"><g fill="none" stroke="#c9a227" stroke-width="1.4"><circle cx="34" cy="34" r="10" fill="#f2d492"/><path d="M34 8v14M34 46v14M8 34h14M46 34h14M16 16l10 10M42 42l10 10M52 16L42 26M26 42L16 52"/><path d="M52 62q22-4 30-24M62 72q20 2 32-12" stroke="#7d9b6a"/></g></svg>
 
 <div id="abertura" onclick="this.style.display='none'">
-  <div class="placa"><h1>Bela</h1><p>3 aninhos</p></div>
-  <p class="frase">Um convite especial<br>chegou para você!</p>
-  <div class="envelope">💌</div>
-  <p class="clique">Clique no envelope para abrir</p>
-  <img class="turma" style="width:min(72vw,300px)" src="turma.png">
+  <h1 class="nome">Bela</h1>
+  <p class="anos">3 aninhos</p>
+  <p class="frase">Um convite especial<br>chegou para você</p>
+  <svg class="envelope" viewBox="0 0 220 150"><rect x="8" y="18" width="204" height="124" rx="8" fill="#fffdf4" stroke="#c9a227" stroke-width="2"/><path d="M10 24l100 72L210 24" fill="none" stroke="#c9a227" stroke-width="2"/><circle cx="110" cy="92" r="21" fill="#b23a2e"/><text x="110" y="103" text-anchor="middle" font-family="Great Vibes" font-size="30" fill="#fff">B</text></svg>
+  <p class="clique">Clique para abrir</p>
+  <img class="turma" style="width:min(70vw,290px)" src="turma.png">
 </div>
 
 <main id="principal">
-  <div class="placa"><h1>Bela</h1><p>3 aninhos</p></div>
-  <p class="convite">O SÍTIO ESTÁ EM FESTA!<br>TODA A TURMA ESTÁ CONVOCADA<br>PARA ESSE DIA ESPECIAL!</p>
+  <h1 class="nome">Bela</h1>
+  <p class="anos">3 aninhos</p>
+  <p class="convite">O sítio está em festa!<br>Toda a turma está convocada<br>para esse dia especial</p>
   <div class="data">
-    <div><b>09/01</b><span>SÁBADO</span></div>
-    <div class="meio">🌻</div>
-    <div><b>18h30</b><span>HORAS</span></div>
+    <div><b>09/01</b><span>Sábado</span></div>
+    <div class="divisor"></div>
+    <div><b>18h30</b><span>Horas</span></div>
   </div>
   <p class="local">Espaço Elza Marques</p>
   <div class="contagem">
@@ -88,15 +93,15 @@ main,section{position:relative;z-index:2;max-width:520px;margin:auto;padding:34p
     <div><b id="s">0</b><span>seg</span></div>
   </div>
   <div class="botoes">
-    <button onclick="abrir('confirmar')"><span class="circulo">♥</span>CONFIRMAR<br>PRESENÇA</button>
-    <button onclick="abrir('presentes')"><span class="circulo">🎁</span>SUGESTÕES DE<br>PRESENTES</button>
-    <a target="_blank" href="https://www.google.com/maps/search/Espa%C3%A7o+Elza+Marques+Recep%C3%A7%C3%B5es"><span class="circulo">📍</span>COMO<br>CHEGAR</a>
+    <button onclick="abrir('confirmar')"><span class="circulo"><svg viewBox="0 0 24 24"><path d="M12 20.5C6 16.5 3 13.3 3 9.6 3 6.9 5 5 7.5 5c1.8 0 3.5 1 4.5 2.6C13 6 14.7 5 16.5 5 19 5 21 6.9 21 9.6c0 3.7-3 6.9-9 10.9z"/></svg></span>Confirmar<br>presença</button>
+    <button onclick="abrir('presentes')"><span class="circulo"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10"/><path d="M3 10h18M12 10v10M12 10c-4 0-5-1.4-5-3 0-1.4 1.2-2.4 2.6-2C11.4 5.5 12 8 12 10zm0 0c4 0 5-1.4 5-3 0-1.4-1.2-2.4-2.6-2C12.6 5.5 12 8 12 10z"/></svg></span>Sugestões de<br>presentes</button>
+    <a target="_blank" href="https://www.google.com/maps/search/Espa%C3%A7o+Elza+Marques+Recep%C3%A7%C3%B5es"><span class="circulo"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>Como<br>chegar</a>
   </div>
   <img class="turma" src="turma.png">
 </main>
 
 <section id="confirmar">
-  <div class="placa"><h1>Bela</h1><p>3 aninhos</p></div>
+  <div class="topo"><h1 class="nome" style="font-size:72px">Bela</h1><p class="anos">3 aninhos</p></div>
   <h2>Você vem à festa?</h2>
   <label>Seu nome</label>
   <input id="nome" placeholder="Nome e sobrenome">
@@ -118,19 +123,19 @@ main,section{position:relative;z-index:2;max-width:520px;margin:auto;padding:34p
 </section>
 
 <section id="presentes">
-  <div class="placa"><h1>Bela</h1><p>3 aninhos</p></div>
+  <div class="topo"><h1 class="nome" style="font-size:72px">Bela</h1><p class="anos">3 aninhos</p></div>
   <h2>Sugestões de presentes</h2>
   <p class="intro">Sua presença é o nosso maior presente!<br>Mas, se quiser presentear, aqui vão algumas ideias:</p>
-  <div class="presente"><div class="icone">👗</div><div><b>Roupa</b><span>Tamanho 3/4 anos</span></div></div>
-  <div class="presente"><div class="icone">👟</div><div><b>Sapato</b><span>Número 24/25</span></div></div>
-  <div class="presente"><div class="icone">🧸</div><div><b>Brinquedos</b><span>Adoro brincar!</span></div></div>
+  <div class="presente"><div class="icone"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0 6 0l3 2-2 4-1-1v11H9V9L8 10 6 6z"/></svg></div><div><b>Roupa</b><span>Tamanho 3/4 anos</span></div></div>
+  <div class="presente"><div class="icone"><svg viewBox="0 0 24 24"><path d="M3 17V8l6 4 4-2c2 3 5 4 8 5v2zM3 20h18"/></svg></div><div><b>Sapato</b><span>Número 24/25</span></div></div>
+  <div class="presente"><div class="icone"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><circle cx="12" cy="13" r="6"/><circle cx="10" cy="12" r=".6" fill="#b23a2e"/><circle cx="14" cy="12" r=".6" fill="#b23a2e"/></svg></div><div><b>Brinquedos</b><span>Adoro brincar!</span></div></div>
   <button class="voltar" onclick="voltar()">Voltar</button>
   <img class="turma" src="turma.png">
 </section>
 
 <script>
 let vai=true,quantidade=1;
-for(let i=0;i<22;i++){const p=document.createElement('div');p.className='petala';p.innerText='❀';p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*16)+'px';p.style.animationDuration=(7+Math.random()*8)+'s';p.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(p)}
+for(let i=0;i<18;i++){const p=document.createElement('div');p.className='petala';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(8+Math.random()*8)+'s';p.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(p)}
 function abrir(id){principal.style.display='none';document.getElementById(id).style.display='block';window.scrollTo(0,0)}
 function voltar(){confirmar.style.display='none';presentes.style.display='none';principal.style.display='block';window.scrollTo(0,0)}
 function escolher(v){vai=v;vou.classList.toggle('ativo',v);naovou.classList.toggle('ativo',!v)}
