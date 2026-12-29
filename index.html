@@ -71,11 +71,16 @@ background-blend-mode:multiply}
 #presentes .voltar{display:block;margin:28px auto 26px;position:relative;z-index:4}
 .petala{position:fixed;top:-16px;width:10px;height:14px;background:#f6bd45;border-radius:80% 0 80% 0;opacity:.55;animation:cair linear infinite;z-index:60;pointer-events:none}
 @keyframes cair{to{transform:translateY(110vh) rotate(300deg)}}
+#musica{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;bottom:0;left:0}
+#som{position:fixed;right:16px;bottom:16px;z-index:70;width:52px;height:52px;border-radius:50%;border:3px solid #fff;background:#d90429;color:#fff;font-size:22px;cursor:pointer;box-shadow:0 8px 18px #7c1d0044;display:none}
 </style>
 </head>
 <body>
 
-<div id="abertura" onclick="this.style.display='none'">
+<div id="musica"></div>
+<button id="som" onclick="alternarSom()">♪</button>
+
+<div id="abertura" onclick="abrirConvite()">
   <div class="cartao">
     <img class="logoimg" src="logo.jpg">
     <p class="frase">Um convite especial<br>chegou para você!</p>
@@ -138,16 +143,31 @@ background-blend-mode:multiply}
   <img class="logoimg menor" src="logo.jpg">
   <h2>Sugestões de presentes</h2>
   <p class="intro">Sua presença é o nosso maior presente!<br>Mas, se quiser presentear, aqui vão algumas ideias:</p>
-  <div class="presente"><div class="icone"><img src="vestido.jpg"></div><div><b>Roupa</b><span>Tamanho 3/4 anos</span></div></div>
-  <div class="presente"><div class="icone"><img src="sapato.jpg"></div><div><b>Sapato</b><span>Número 24/25</span></div></div>
+  <div class="presente"><div class="icone"><img src="vestido.jpg"></div><div><b>Roupa</b><span>Tamanho 3 ou 4</span></div></div>
+  <div class="presente"><div class="icone"><img src="sapato.jpg"></div><div><b>Sapato</b><span>Número 24, 25</span></div></div>
   <div class="presente"><div class="icone"><img src="emilia.jpg"></div><div><b>Brinquedos</b><span>Adoro brincar!</span></div></div>
-  <p class="intro" style="margin:30px 10px 0">Essas são apenas algumas ideias para ajudar, tá? Sinta-se totalmente à vontade para presentear com o que quiser, do jeitinho que o seu coração escolher. O que mais importa pra gente é ter você comemorando com a Isabela, e todo carinho será recebido com muita alegria!</p>
+  <p class="intro" style="margin:30px 10px 0">Essas são apenas algumas ideias para ajudar. Sinta-se totalmente à vontade para presentear com o que quiser. O que mais importa pra gente é ter você, e todo carinho será recebido com muita alegria!</p>
   <button class="voltar" onclick="voltar()">Voltar</button>
   <img class="turma" src="turma.png">
 </section>
 
+<script src="https://www.youtube.com/iframe_api"></script>
 <script>
-let vai=true,quantidade=1;
+let vai=true,quantidade=1,tocador=null,tocando=false;
+function onYouTubeIframeAPIReady(){
+  tocador=new YT.Player('musica',{height:'1',width:'1',videoId:'i9RbBcDTRAI',
+    playerVars:{autoplay:0,controls:0,loop:1,playlist:'i9RbBcDTRAI',playsinline:1}});
+}
+function abrirConvite(){
+  abertura.style.display='none';
+  som.style.display='block';
+  if(tocador&&tocador.playVideo){tocador.playVideo();tocando=true}
+}
+function alternarSom(){
+  if(!tocador)return;
+  if(tocando){tocador.pauseVideo();tocando=false;som.innerText='▶'}
+  else{tocador.playVideo();tocando=true;som.innerText='♪'}
+}
 for(let i=0;i<16;i++){const p=document.createElement('div');p.className='petala';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(8+Math.random()*8)+'s';p.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(p)}
 function abrir(id){principal.style.display='none';document.getElementById(id).style.display='block';window.scrollTo(0,0)}
 function voltar(){confirmar.style.display='none';presentes.style.display='none';principal.style.display='block';window.scrollTo(0,0)}
