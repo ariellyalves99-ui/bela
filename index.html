@@ -3,41 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bela 3 Anos</title>
+<title>Sítio da Bela - 3 Anos</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:linear-gradient(#8ed8ff,#fff7c2);min-height:100vh;display:flex;justify-content:center;padding:20px}
-.card{background:#fffdf0;max-width:430px;width:100%;border-radius:30px;padding:30px 22px;text-align:center;box-shadow:0 10px 30px #0003;border:6px solid #ffcf3f}
-h1{font-size:64px;color:#e63946;line-height:1;text-shadow:3px 3px #ffcf3f}
-h2{color:#1d7a2f;font-size:32px;margin:8px 0 18px}
-p{font-size:19px;color:#444;margin:10px 0;line-height:1.4}
-.info{background:#eaf7e6;border-radius:18px;padding:16px;margin:20px 0}
-input{width:100%;padding:15px;margin:8px 0;border:2px solid #ffcf3f;border-radius:14px;font-size:17px}
-button,a.btn{display:block;width:100%;padding:16px;margin-top:12px;border:0;border-radius:16px;background:#25d366;color:white;font-size:19px;font-weight:bold;text-decoration:none;cursor:pointer}
-a.mapa{background:#e63946}
-#contagem{font-weight:bold;color:#e63946;font-size:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Nunito,sans-serif;background:linear-gradient(#38b6ff 0%,#aee9ff 48%,#7ed957 49%,#2f9e44 100%);min-height:100vh;padding:18px 12px 260px}
+#abertura{position:fixed;inset:0;z-index:10;background:radial-gradient(circle at top,#ffe45e,#ffb703 55%,#fb8500);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer}
+#abertura h1{font-family:Fredoka;color:#fff;font-size:52px;text-shadow:4px 4px #d90429;line-height:1.05}
+#abertura p{background:#d90429;color:#fff;font-weight:800;font-size:20px;padding:15px 30px;border-radius:999px;margin-top:24px;animation:pulsa 1s infinite alternate}
+@keyframes pulsa{to{transform:scale(1.08)}}
+.card{max-width:460px;margin:auto;background:#fffbe6;border:8px solid #ffb703;outline:5px solid #2f9e44;border-radius:42px;padding:28px 20px;text-align:center;box-shadow:0 20px 45px #0005}
+.sitio{font-family:Fredoka;color:#2f9e44;font-size:23px}
+.nome{font-family:Fredoka;font-size:88px;line-height:.95;color:#d90429;text-shadow:4px 4px #ffb703}
+.idade{display:inline-block;background:#2f9e44;color:#fff;font-family:Fredoka;font-size:34px;padding:4px 30px;border-radius:999px;transform:rotate(-3deg);margin:10px 0 16px}
+.texto{color:#5a4632;font-size:18px;line-height:1.45}
+.info{display:flex;gap:9px;margin:20px 0}
+.info div{flex:1;border-radius:20px;padding:14px 4px;color:#fff;font-weight:800}
+.info div:nth-child(1){background:#d90429}
+.info div:nth-child(2){background:#ffb703;color:#7a4a00}
+.info div:nth-child(3){background:#38b6ff}
+.info b{display:block;font-family:Fredoka;font-size:25px}
+.local{background:#e7f7e7;border:3px dashed #2f9e44;border-radius:20px;padding:16px;color:#1e6b2e;font-size:18px}
+#contagem{margin:17px 0;color:#d90429;font-weight:800;font-size:19px}
+input{width:100%;padding:16px;margin:7px 0;border:3px solid #ffb703;border-radius:16px;font-size:17px;font-family:Nunito}
+button,a.btn{display:block;width:100%;padding:17px;margin-top:12px;border:0;border-radius:18px;color:#fff;font-size:19px;font-weight:800;text-decoration:none;cursor:pointer;font-family:Nunito}
+button{background:#25d366;box-shadow:0 6px 0 #178a46}
+a.mapa{background:#d90429;box-shadow:0 6px 0 #8f021c}
+.turma-embaixo{position:fixed;left:0;right:0;bottom:0;z-index:5;text-align:center;pointer-events:none}
+.turma-embaixo img{width:min(100%,540px);display:block;margin:auto;filter:drop-shadow(0 4px 4px #0004)}
 </style>
 </head>
 <body>
-<div class="card">
-  <p>🌻 Você foi convidado para o 🌻</p>
-  <h1>BELA</h1>
-  <h2>3 ANOS</h2>
-  <p>Venha comemorar com a gente no Sítio da Bela!</p>
-
-  <div class="info">
-    <p>📅 <b>09 de janeiro</b></p>
-    <p>🕡 <b>Às 18h30</b></p>
-    <p>📍 <b>Espaço Elza Marques Recepções</b></p>
-    <p id="contagem"></p>
-  </div>
-
-  <input id="nome" placeholder="Digite seu nome">
-  <input id="qtd" type="number" min="1" placeholder="Quantas pessoas vão? Ex: 3">
-
-  <button onclick="confirmar()">✅ Confirmar presença</button>
-  <a class="btn mapa" target="_blank" href="https://www.google.com/maps/search/Espa%C3%A7o+Elza+Marques+Recep%C3%A7%C3%B5es">📍 Ver localização</a>
+<div id="abertura" onclick="this.style.display='none'">
+  <div style="font-size:70px">💌</div>
+  <h1>Você foi<br>convidado!</h1>
+  <p>👆 Clique para abrir</p>
 </div>
+
+<div class="card">
+  <p class="sitio">🌻 BEM-VINDO AO SÍTIO DA 🌻</p>
+  <div class="nome">BELA</div>
+  <div class="idade">3 ANOS</div>
+  <p class="texto">A Emília, o Visconde, a Narizinho, o Pedrinho e toda a turma te esperam pra essa festa!</p>
+  <div class="info">
+    <div><b>09</b>JANEIRO</div>
+    <div><b>18h30</b>HORÁRIO</div>
+    <div><b>3</b>ANINHOS</div>
+  </div>
+  <div class="local">📍 <b>Espaço Elza Marques Recepções</b></div>
+  <p id="contagem"></p>
+  <input id="nome" placeholder="✏️ Digite seu nome">
+  <input id="qtd" type="number" min="1" placeholder="👨‍👩‍👧 Quantas pessoas vão?">
+  <button onclick="confirmar()">✅ Confirmar presença</button>
+  <a class="btn mapa" target="_blank" href="https://www.google.com/maps/search/Espa%C3%A7o+Elza+Marques+Recep%C3%A7%C3%B5es">📍 Como chegar</a>
+</div>
+
+<div class="turma-embaixo"><img src="turma.png"></div>
 
 <script>
 function confirmar(){
@@ -50,11 +71,7 @@ function confirmar(){
 const festa=new Date('2027-01-09T18:30:00');
 setInterval(()=>{
   const falta=festa-new Date();
-  if(falta<0){document.getElementById('contagem').innerText='É hoje! 🎉';return;}
-  const d=Math.floor(falta/86400000);
-  const h=Math.floor(falta/3600000)%24;
-  const m=Math.floor(falta/60000)%60;
-  document.getElementById('contagem').innerText=`Faltam ${d} dias, ${h}h e ${m}min 🎉`;
+  contagem.innerText=falta<0?'É hoje! 🎉':`⏳ Faltam ${Math.floor(falta/86400000)} dias, ${Math.floor(falta/3600000)%24}h e ${Math.floor(falta/60000)%60}min`;
 },1000);
 </script>
 </body>
