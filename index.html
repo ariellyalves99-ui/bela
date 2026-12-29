@@ -7,14 +7,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fredoka:wght@400;500;600&family=Great+Vibes&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Quicksand,sans-serif;min-height:100vh;overflow-x:hidden;text-align:center;color:#d3542a;
+body{font-family:Quicksand,sans-serif;min-height:100vh;overflow-x:hidden;text-align:center;color:#d3542a;padding:14px;
 background:
 repeating-linear-gradient(0deg,#e63b2e 0 34px,#f7b731 34px 68px,#fff3cf 68px 84px,#e63b2e 84px 118px),
 repeating-linear-gradient(90deg,#f7b731 0 34px,#e63b2e 34px 68px,#f28c28 68px 102px);
-background-blend-mode:multiply;padding:14px}
-body:before{content:"";position:fixed;inset:0;background:
-repeating-linear-gradient(90deg,transparent 0 30px,#ffffff55 30px 34px),
-repeating-linear-gradient(0deg,transparent 0 30px,#ffffff55 30px 34px);pointer-events:none;z-index:0}
+background-blend-mode:multiply}
 .cartao{position:relative;z-index:2;max-width:560px;margin:auto;background:#fffdf8;border-radius:280px 280px 26px 26px;padding:26px 30px 0;box-shadow:0 10px 34px #7c1d0038;overflow:hidden}
 .cartao:before{content:"";position:absolute;inset:12px;border:3px dashed #9b7bb8;border-radius:270px 270px 20px 20px;pointer-events:none;z-index:3}
 .logo{position:relative;width:min(76vw,330px);margin:2px auto 0;background:linear-gradient(#35a7e8 0 58%,#35a852 58% 100%);border:6px solid #fff;outline:3px solid #1d7a3a;border-radius:50%;padding:30px 18px 20px;box-shadow:0 8px 20px #0002;overflow:hidden}
@@ -44,8 +41,12 @@ repeating-linear-gradient(0deg,transparent 0 30px,#ffffff55 30px 34px);pointer-e
 .cenario{position:relative;margin:22px -30px 0}
 .turma{width:min(88vw,400px);display:block;margin:0 auto;position:relative;z-index:2}
 .morro{display:block;width:100%;margin-top:-8px}
-#abertura{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:14px;cursor:pointer}
-#abertura .cartao{width:100%;padding-bottom:26px}
+#abertura{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:14px;cursor:pointer;overflow-y:auto;
+background:
+repeating-linear-gradient(0deg,#e63b2e 0 34px,#f7b731 34px 68px,#fff3cf 68px 84px,#e63b2e 84px 118px),
+repeating-linear-gradient(90deg,#f7b731 0 34px,#e63b2e 34px 68px,#f28c28 68px 102px);
+background-blend-mode:multiply}
+#abertura .cartao{width:100%;padding-bottom:26px;flex:none}
 #abertura .frase{font-family:'Great Vibes',cursive;font-size:46px;color:#c21807;margin:26px 0 2px;line-height:1.2}
 .envelope{width:210px;filter:drop-shadow(0 16px 16px #7c1d0033);animation:pulsa 1.2s ease-in-out infinite alternate}
 @keyframes pulsa{to{transform:scale(1.05) rotate(-2deg)}}
@@ -66,14 +67,13 @@ repeating-linear-gradient(0deg,transparent 0 30px,#ffffff55 30px 34px);pointer-e
 .acoes button{padding:15px 26px;border-radius:999px;font-family:Fredoka;font-size:16px;cursor:pointer}
 .voltar{background:#fff;border:2px solid #f2c230;color:#b07d1e}
 .enviar{flex:1;background:#2f9e44;border:0;color:#fff}
-.intro{text-align:center;font-weight:600;line-height:1.5;margin-bottom:20px;position:relative;z-index:4}
-.presente{display:flex;align-items:center;gap:18px;background:#fff7dd;border:2px solid #f2c23066;border-radius:20px;padding:15px 20px;margin:12px 0;position:relative;z-index:4}
-.presente .icone{width:64px;height:64px;flex:none;border-radius:50%;border:3px solid #fff;display:flex;align-items:center;justify-content:center}
-.presente svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.presente b{display:block;font-family:Fredoka;color:#c21807;font-size:21px;font-weight:500}
-.presente span{font-weight:600}
-#presentes .voltar{display:block;margin:24px auto 26px;position:relative;z-index:4}
-.petala{position:fixed;top:-16px;width:10px;height:14px;background:#f6bd45;border-radius:80% 0 80% 0;opacity:.55;animation:cair linear infinite;z-index:5}
+.intro{text-align:center;font-weight:600;color:#7a6a55;line-height:1.5;margin-bottom:26px;position:relative;z-index:4}
+.presente{display:flex;align-items:center;gap:20px;margin:22px 6px;position:relative;z-index:4}
+.presente .icone{width:78px;height:78px;flex:none;border-radius:50%;background:#fdf0d5;display:flex;align-items:center;justify-content:center;font-size:42px;line-height:1}
+.presente b{display:block;font-family:Fredoka;color:#3d3428;font-size:23px;font-weight:500}
+.presente span{color:#8a7d6b;font-weight:600;font-size:17px}
+#presentes .voltar{display:block;margin:28px auto 26px;position:relative;z-index:4}
+.petala{position:fixed;top:-16px;width:10px;height:14px;background:#f6bd45;border-radius:80% 0 80% 0;opacity:.55;animation:cair linear infinite;z-index:60;pointer-events:none}
 @keyframes cair{to{transform:translateY(110vh) rotate(300deg)}}
 </style>
 </head>
@@ -148,9 +148,9 @@ repeating-linear-gradient(0deg,transparent 0 30px,#ffffff55 30px 34px);pointer-e
   <div class="logo"><h1>SÍTIO</h1><p>DO PICAPAU AMARELO</p></div>
   <h2>Sugestões de presentes</h2>
   <p class="intro">Sua presença é o nosso maior presente!<br>Mas, se quiser presentear, aqui vão algumas ideias:</p>
-  <div class="presente"><div class="icone c1"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0 6 0l3 2-2 4-1-1v11H9V9L8 10 6 6z"/></svg></div><div><b>Roupa</b><span>Tamanho 3/4 anos</span></div></div>
-  <div class="presente"><div class="icone c3"><svg viewBox="0 0 24 24"><path d="M3 17V8l6 4 4-2c2 3 5 4 8 5v2zM3 20h18"/></svg></div><div><b>Sapato</b><span>Número 24/25</span></div></div>
-  <div class="presente"><div class="icone c2"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><circle cx="12" cy="13" r="6"/><circle cx="10" cy="12" r=".6" fill="#fff"/><circle cx="14" cy="12" r=".6" fill="#fff"/></svg></div><div><b>Brinquedos</b><span>Adoro brincar!</span></div></div>
+  <div class="presente"><div class="icone">👗</div><div><b>Roupa</b><span>Tamanho 3/4 anos</span></div></div>
+  <div class="presente"><div class="icone">👟</div><div><b>Sapato</b><span>Número 24/25</span></div></div>
+  <div class="presente"><div class="icone">🧸</div><div><b>Brinquedos</b><span>Adoro brincar!</span></div></div>
   <button class="voltar" onclick="voltar()">Voltar</button>
   <img class="turma" src="turma.png">
 </section>
